@@ -1,0 +1,9 @@
+TASK 1 | Student list
+Added 101 through 105
+Removed 102: true
+Found: 104  Lidya Pinar      CENG   3.18   51
+ID   Name             Dept   GPA   Credits
+101  Zeynep Oktay     CENG   2.84   62
+103  Hilal Yelekci    EE     3.91   83
+104  Lidya Pinar      CENG   3.18   51
+105  Sueda Uluca      IE     3.62   77

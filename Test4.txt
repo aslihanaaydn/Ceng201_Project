@@ -1,0 +1,38 @@
+TASK 4 | University system
+Registered: 101  CENG201  1760000000000
+Registered: 102  MATH123  1760000001000
+Registered: 103  STAT301  1760000002000
+Registered: 104  CENG201  1760000003000
+ID   Name             Dept   GPA   Credits
+101  Zeynep Oktay     CENG   2.84   62
+102  Mina Solak       MATH   3.10   45
+103  Hilal Yelekci    EE     3.91   83
+104  Lidya Pinar      CENG   3.18   51
+105  Sueda Uluca      IE     3.62   77
+106  Esin Bahat       STAT   2.71   33
+107  Aybilge Karaca   CENG   3.91   90
+108  Mete Han         CHEM   3.03   48
+109  Selim Amani      MATH   3.64   96
+110  Abidin Aydin     CENG   3.55   70
+Waiting (1) - front first
+105  SENG398  1760000004000
+Drops - newest first
+108  CHEM101  1759999999000
+106  CENG305  1759999998000
+Active enrollments
+104/CENG201
+103/STAT301
+102/MATH123
+101/CENG201
+GPA - descending
+ID   Name             Dept   GPA   Credits
+103  Hilal Yelekci    EE     3.91   83
+107  Aybilge Karaca   CENG   3.91   90
+109  Selim Amani      MATH   3.64   96
+105  Sueda Uluca      IE     3.62   77
+110  Abidin Aydin     CENG   3.55   70
+104  Lidya Pinar      CENG   3.18   51
+102  Mina Solak       MATH   3.10   45
+108  Mete Han         CHEM   3.03   48
+101  Zeynep Oktay     CENG   2.84   62
+106  Esin Bahat       STAT   2.71   33
