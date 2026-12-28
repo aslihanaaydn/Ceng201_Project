@@ -1,8 +1,8 @@
-/** Veri yapılarını ve ders işlemlerini ek test kütüphanesi kullanmadan sınar. */
+//Veri yapılarını ve ders işlemlerini ek test kütüphanesi kullanmadan sınar. 
 public class SystemTest {
     private static int checks;
 
-    // Başarısız olan ilk kontrolün numarasını bildirir.
+    // Başarısız olan ilk kontrolün numarası.
     private static void check(boolean condition) {
         checks++;
         if (!condition) {
@@ -10,7 +10,7 @@ public class SystemTest {
         }
     }
 
-    // Hem kayıt hem bırakma işlemlerinde eksik ve boş ders kodlarını dener.
+    // Hem kayıt hem bırakma işlemlerinde eksik ve boş ders kodları.
     private static void testInvalidCourses() {
         String[] invalidCodes = {null, "", "   "};
 
@@ -46,7 +46,7 @@ public class SystemTest {
         check(list.removeStudent(3) && list.removeStudent(2) && list.removeStudent(1));
         check(list.addStudent(b) && list.findStudent(2) == b);
 
-        // Aynı zaman damgasına sahip talepler de eklenme sırasıyla çıkmalıdır.
+        // Aynı zamana sahip istekler de eklenme sırasıyla çıkmalıdır.
         RegistrationQueue q = new RegistrationQueue();
         RegistrationRequest x = new RegistrationRequest(1, "ceng201", 1);
         RegistrationRequest y = new RegistrationRequest(2, "MATH123", 1);
@@ -64,7 +64,7 @@ public class SystemTest {
         stack.push(drop);
         check(stack.peek() == drop && stack.pop() == drop && stack.peek() == null);
 
-        // Aynı derse tekrar kaydolmayı, ders bırakmayı ve geri almayı sınar.
+        // Aynı derse tekrar kaydolma, ders bırakma ve geri alma
         UniversitySystem u = new UniversitySystem();
         check(!u.addRegistrationRequest(x) && !u.addDropRecord(drop));
         check(u.addStudent(a) && u.addRegistrationRequest(x));
