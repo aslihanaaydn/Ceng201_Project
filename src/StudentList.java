@@ -1,4 +1,4 @@
-/** Her öğrenci numarasının yalnızca bir kez yer aldığı tek yönlü bağlı liste. */
+//Öğrenciler numarasının yalnızca bir kez yer aldığı singly linked list.
 public class StudentList {
     private Node<Student> head;
     private Node<Student> tail;
@@ -94,7 +94,7 @@ public class StudentList {
         Node<Student> last = null;
         while (a != null && b != null) {
             Node<Student> chosen;
-            // Ortalamalar eşitse soldaki öğrenciyi seçerek önceki sırayı koruruz.
+            // Ortalamalar eşitse soldaki öğrenciyi seçerek önceki sırayı koruyoruz.
             if (a.value.gpa >= b.value.gpa) {
                 chosen = a;
                 a = a.next;
@@ -109,7 +109,7 @@ public class StudentList {
             }
             last = chosen;
         }
-        // İki parça da başlangıçta doluydu. Kalan düğümleri son seçilen düğüme bağlarız.
+        // İki parça da başta doluydu. Kalan düğümleri son seçilen düğüme bağladık.
         if (a != null) {
             last.next = a;
         } else {
