@@ -1,4 +1,4 @@
-/** Dört senaryoyu sırayla çalıştırır. Tek bir görev için 1 ile 4 arasında bir sayı verilebilir. */
+//Dört senaryoyu sırayla çalıştırır. Tek görev için 1 ile 4 arasında bir sayı verilebilir. 
 public class Main {
     private static final Student[] DATA = {
             new Student(101, "Zeynep Oktay", "CENG", 2.84, 62),
@@ -12,7 +12,7 @@ public class Main {
             new Student(109, "Selim Amani", "MATH", 3.64, 96),
             new Student(110, "Abidin Aydin", "CENG", 3.55, 70)
     };
-    // COURSES dizisindeki her ders, DATA dizisinde aynı sıradaki öğrenciye aittir.
+    // COURSES dizisindeki her ders, DATA'daki aynı sıradaki öğrenciye aittir.
     private static final String[] COURSES = {
             "CENG201", "MATH123", "STAT301", "CENG201", "SENG398", "CENG305", "MATH223", "CHEM101"
     };
@@ -36,7 +36,7 @@ public class Main {
         list.printList();
     }
 
-    // Sekiz talepten ilk üçü işlenince sıranın başında 104 numaralı öğrenci kalır.
+    // Sekiz istekten ilk üçü işlenince sıranın başında 104 numaralı öğrenci kalır. fifo
     private static void task2() {
         System.out.println("TASK 2 | Registration queue");
         RegistrationQueue queue = new RegistrationQueue();
@@ -50,7 +50,7 @@ public class Main {
         queue.printQueue();
     }
 
-    // Beş kayıttan son ikisi çıkarılınca tepede 103 numaralı öğrencinin kaydı kalır.
+    // Beş kayıttan son ikisi çıkarılınca tepede ,peek, 103 numaralı öğrencinin kaydı kalır. lifo
     private static void task3() {
         System.out.println("TASK 3 | Drop stack");
         DropStack stack = new DropStack();
@@ -64,7 +64,7 @@ public class Main {
         stack.printStack();
     }
 
-    // Dört talebi işledikten sonra sistemin durumunu ve sıralanmış listeyi gösterir.
+    // İstekler işlendikten sonra sistemin durumunu ve sıralanmış listeyi gösterir.
     private static void task4() {
         System.out.println("TASK 4 | University system");
         UniversitySystem system = new UniversitySystem();
@@ -74,7 +74,7 @@ public class Main {
         for (int i = 0; i < 5; i++) {
             system.addRegistrationRequest(request(i));
         }
-        // Bu iki ders, mevcut kayıt döneminden önce bırakılmıştır.
+        // Bu iki ders, şimdiki kayıt döneminden önce bırakıldı.
         system.addDropRecord(new DropRecord(DATA[5].studentId, COURSES[5], BASE - 2000));
         system.addDropRecord(new DropRecord(DATA[7].studentId, COURSES[7], BASE - 1000));
         for (int i = 0; i < 4; i++) {
