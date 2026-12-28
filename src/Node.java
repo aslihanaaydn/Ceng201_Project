@@ -1,4 +1,4 @@
-/** Liste, kuyruk ve yığın aynı düğüm yapısını kullanır. T, saklanan verinin türüdür. */
+//Liste, queue ve stack aynı node yapısını kullanır. T, saklanan verinin türü. 
 final class Node<T> {
     final T value;
     // Son düğümde next değeri null olur.
