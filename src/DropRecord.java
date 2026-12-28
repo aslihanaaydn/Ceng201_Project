@@ -12,7 +12,7 @@ public final class DropRecord {
             throw new IllegalArgumentException("Invalid student ID or time");
         }
         this.studentId = studentId;
-        // Türkçe karakter düzeltmesi.
+        // Türkçe karakter düzeltmesiiçin.
         this.courseCode = courseCode.strip().replace('i', 'I').toUpperCase();
         this.dropTime = dropTime;
     }
