@@ -1,5 +1,4 @@
-/** Öğrencinin ders talebini saklar. Talep zamanı, 1 Ocak 1970 UTC’den itibaren geçen milisaniyedir. */
-public final class RegistrationRequest {
+// Öğrencinin ders kayıt talebini ve talep zamanını tutar.
     public final int studentId;
     public final String courseCode;
     public final long requestTime;
