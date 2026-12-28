@@ -1,4 +1,4 @@
-/** Öğrenci listesini, bekleyen talepleri, aktif dersleri ve ders bırakma geçmişini yönetir. */
+// Öğrenci listesini, bekleyen istekleri, aktif dersleri ve ders bırakma geçmişini yönetiyor.
 public class UniversitySystem {
     private final StudentList students = new StudentList();
     private final RegistrationQueue queue = new RegistrationQueue();
@@ -9,7 +9,7 @@ public class UniversitySystem {
         return students.addStudent(student);
     }
 
-    // Listede bulunmayan bir öğrenci için talep oluşturulmaz.
+    // Listede bulunmayan bir öğrenci için istek oluşturulmaz.
     public boolean addRegistrationRequest(RegistrationRequest request) {
         if (students.findStudent(request.studentId) == null) {
             return false;
@@ -18,7 +18,7 @@ public class UniversitySystem {
         return true;
     }
 
-    // Öğrenci numarası ve ders kodu birlikte bir kaydı tanımlar. Örneğin 101/CENG201.
+    // Öğrenci id ve ders kodu birlikte bir kaydı tanımlar. 101/CENG201.
     public boolean isEnrolled(int id, String code) {
         String key = id + "/" + code.strip().replace('i', 'I').toUpperCase();
         for (Node<String> p = active; p != null; p = p.next) {
@@ -35,7 +35,7 @@ public class UniversitySystem {
         active = node;
     }
 
-    // Sıradaki talep kuyruktan çıkar. Aynı ders ikinci kez aktif kayıtlara eklenmez.
+    // Sıradaki istek stackten çıkar. Aynı ders ikinci kez aktif kayıtlara eklenmez.
     public RegistrationRequest processRegistrationRequest() {
         RegistrationRequest r = queue.dequeue();
         if (r == null) {
@@ -72,7 +72,7 @@ public class UniversitySystem {
         return true;
     }
 
-    // Tüm öğrenciler ortak bir yığın kullandığı için sistemdeki son bırakma işlemi geri alınır.
+    // Tüm öğrenciler ortak bir stack kullandığı için sistemdeki son bırakma işlemi geri alınır.
     public boolean undoLastDrop() {
         DropRecord r = drops.peek();
         // Öğrenci derse yeniden kaydolmuşsa geçmişteki kaydı silmeden işlemi durdurur.
@@ -84,7 +84,7 @@ public class UniversitySystem {
         return true;
     }
 
-    // Sıralama öncesinde öğrencileri, bekleyen talepleri, bırakılan ve aktif dersleri gösterir.
+    // Sıralama öncesinde öğrencileri, bekleyen istekleri, bırakılan ve aktif dersleri gösterir.
     public void printState() {
         students.printList();
         queue.printQueue();
