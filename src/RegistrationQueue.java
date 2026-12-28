@@ -23,7 +23,7 @@ public class RegistrationQueue {
         }
         RegistrationRequest request = front.value;
         front = front.next;
-        // Son talep çıkınca kuyruğun iki ucu da boş olmalıdır.
+        // Son talep çıkınca kuyruğun iki ucu da boş olacak.
         if (front == null) {
             rear = null;
         }
