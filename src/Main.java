@@ -26,6 +26,7 @@ public class Main {
     // Beş öğrenci ekler, 102 numaralı öğrenciyi siler ve 104 numaralı öğrenciyi arar.
     private static void task1() {
         System.out.println("TASK 1 | Student list");
+        System.out.println("****************************************************");
         StudentList list = new StudentList();
         for (int i = 0; i < 5; i++) {
             list.addStudent(DATA[i]);
@@ -39,6 +40,7 @@ public class Main {
     // Sekiz istekten ilk üçü işlenince sıranın başında 104 numaralı öğrenci kalır. fifo
     private static void task2() {
         System.out.println("TASK 2 | Registration queue");
+        System.out.println("****************************************************");
         RegistrationQueue queue = new RegistrationQueue();
         for (int i = 0; i < 8; i++) {
             queue.enqueue(request(i));
@@ -53,6 +55,7 @@ public class Main {
     // Beş kayıttan son ikisi çıkarılınca tepede ,peek, 103 numaralı öğrencinin kaydı kalır. lifo
     private static void task3() {
         System.out.println("TASK 3 | Drop stack");
+        System.out.println("****************************************************");
         DropStack stack = new DropStack();
         for (int i = 0; i < 5; i++) {
             stack.push(new DropRecord(DATA[i].studentId, COURSES[i], BASE + i * 1000L));
@@ -67,6 +70,7 @@ public class Main {
     // İstekler işlendikten sonra sistemin durumunu ve sıralanmış listeyi gösterir.
     private static void task4() {
         System.out.println("TASK 4 | University system");
+        System.out.println("****************************************************");
         UniversitySystem system = new UniversitySystem();
         for (Student student : DATA) {
             system.addStudent(student);
