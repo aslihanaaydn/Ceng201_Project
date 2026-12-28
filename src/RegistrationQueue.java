@@ -1,4 +1,4 @@
-/** Talepler kuyruğun sonuna eklenir ve başvuru sırasına göre baştan alınır. */
+// İstekler kuyruğun sonuna eklenir ve başvuru sırasına göre baştan alınır. fifo
 public class RegistrationQueue {
     private Node<RegistrationRequest> front;
     private Node<RegistrationRequest> rear;
@@ -31,12 +31,12 @@ public class RegistrationQueue {
         return request;
     }
 
-    // Sayaç sayesinde elemanları tek tek dolaşmadan kuyruk uzunluğunu buluruz.
+    // Elemanları tek tek dolaşmadan kuyruk uzunluğunu buluyoruz.
     public int size() {
         return count;
     }
 
-    // Yazdırırken front yerine geçici bir düğüm kullanarak sırayı koruruz.
+    // print ederken front yerine temp node kullanarak sırayı koruruz.
     public void printQueue() {
         System.out.println("Waiting (" + count + ") - front first");
         for (Node<RegistrationRequest> p = front; p != null; p = p.next) {
