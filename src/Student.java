@@ -22,7 +22,7 @@ public final class Student {
 
     @Override
     public String toString() {
-        // Ortalamanın her bilgisayarda nokta ve iki ondalık basamakla görünmesini sağlar.
+        // Ortalamanın her bilgisayarda nokta ve iki ondalık basamakla görünmesini sağlar.-sola yatık
         String grade = String.format("%.2f", gpa).replace(',', '.');
         return String.format("%d  %-16s %-5s  %-4s  %3d",
                 studentId, name, department, grade, completedCredits);
