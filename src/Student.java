@@ -1,4 +1,4 @@
-/** Öğrencinin kimlik ve akademik bilgileri nesne oluşturulduktan sonra değişmez. */
+// Öğrencinin id ve akademik bilgileri nesne oluşturulduktan sonra değişmez. 
 public final class Student {
     public final int studentId;
     public final String name;
@@ -7,7 +7,7 @@ public final class Student {
     public final int completedCredits;
 
     public Student(int studentId, String name, String department, double gpa, int completedCredits) {
-        // Öğrenci numarası pozitif, ortalama 0 ile 4 arasında ve tamamlanan kredi sıfır veya daha büyük olmalıdır.
+        // id>0, gpa>0||gpa<4 ve krediler>0.
         if (studentId <= 0 || name == null || name.isBlank()
                 || department == null || department.isBlank()
                 || !Double.isFinite(gpa) || gpa < 0 || gpa > 4 || completedCredits < 0) {
