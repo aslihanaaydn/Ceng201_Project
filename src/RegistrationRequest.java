@@ -1,4 +1,5 @@
 // Öğrencinin ders kayıt talebini ve talep zamanını tutar.
+public final class RegistrationRequest {
     public final int studentId;
     public final String courseCode;
     public final long requestTime;
