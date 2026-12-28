@@ -1,15 +1,15 @@
-/** En son bırakılan dersin kaydı yığının tepesinde tutulur. */
+// Son bırakılan dersin kaydı stack'in tepesinde
 public class DropStack {
     private Node<DropRecord> top;
 
     public void push(DropRecord record) {
         Node<DropRecord> node = new Node<>(record);
-        // Eski tepeyi yeni düğüme bağlayarak önceki kayıtları koruruz.
+        // Eski tepeyi yeni node'a bağlayarak önceki kayıtları koruyoruz.
         node.next = top;
         top = node;
     }
 
-    // En üstteki kaydı silmeden gösterir. Yığın boşsa null döndürür.
+    // En üstteki kaydı silmeden gösterir, stack boşsa null döner.
     public DropRecord peek() {
         if (top == null) {
             return null;
@@ -27,7 +27,7 @@ public class DropStack {
         return record;
     }
 
-    // Kayıtları en yeniden en eskiye doğru yazdırır.
+    // Kayıtlar yeniden eskiye döner.
     public void printStack() {
         System.out.println("Drops - newest first");
         if (top == null) {
